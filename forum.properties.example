@@ -1,0 +1,26 @@
+# Copy this file to forum.properties next to the JAR / project root (working directory).
+# Never commit forum.properties — it contains secrets.
+
+# TiDB Cloud / MySQL-compatible JDBC URL (add SSL params as required by your cluster).
+# Example:
+# db.url=jdbc:mysql://YOUR_HOST:4000/cca_forum_db?sslMode=VERIFY_IDENTITY&enabledTLSProtocols=TLSv1.2,TLSv1.3
+db.url=
+
+db.user=
+db.password=
+
+# Optional AI chatbot settings (Moonshot/Kimi PoC)
+# Set ai.enabled=true only after entering a valid key.
+ai.enabled=false
+ai.provider=kimi
+ai.base_url=https://api.moonshot.ai/v1/chat/completions
+ai.api_key=
+ai.model=moonshot-v1-8k
+ai.timeout_ms=15000
+ai.max_output_tokens=220
+# Optional: extra follow-up passes only when provider reports truncation (finish_reason=length).
+ai.max_continuations=1
+ai.max_context_comments=12
+ai.max_prompt_chars=1200
+ai.retry_count=1
+ai.cooldown_ms=2500
